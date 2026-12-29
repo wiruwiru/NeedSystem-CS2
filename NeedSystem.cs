@@ -23,7 +23,7 @@ public class NeedSystemBase : BasePlugin, IPluginConfig<BaseConfigs>
     private string _currentMap = string.Empty;
 
     public override string ModuleName => "NeedSystem";
-    public override string ModuleVersion => "1.2.0";
+    public override string ModuleVersion => "1.2.1";
     public override string ModuleAuthor => "luca.uy";
     public override string ModuleDescription => "Allows players to send a message to discord requesting players.";
 
